@@ -1,4 +1,3 @@
-# Dependancies
 ## IDE & Library Versions
 ### Arduino IDE
   - Arduino: 1.8.8
