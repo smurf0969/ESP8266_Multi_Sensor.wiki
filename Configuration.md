@@ -1,4 +1,4 @@
-# Configuration
+## Configuration
 Some of the variables in the script can also be set through the Access Point configuration page to allow the code to be used with different setups
 ```
 /* Configurable within WiFi Access Point */
