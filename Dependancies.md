@@ -10,5 +10,5 @@
 ### Libraries
   - PubSubClient 2.7 [https://github.com/knolleary/pubsubclient.git](https://github.com/knolleary/pubsubclient.git)
   - DHT
-  - WifiManager 0.14 [https://github.com/tzapu/WiFiManager.git](https://github.com/tzapu/WiFiManager.git)
+  - WiFiConnect 1.0.1 [https://github.com/smurf0969/WiFiConnect](https://github.com/smurf0969/WiFiConnect)
   - ArduinoJson 6.8.0-beta [https://github.com/bblanchon/ArduinoJson.git](https://github.com/bblanchon/ArduinoJson.git) or [https://blog.benoitblanchon.fr](https://blog.benoitblanchon.fr)
